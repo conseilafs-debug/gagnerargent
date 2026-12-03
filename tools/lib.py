@@ -303,6 +303,8 @@ def page(path, title, desc, body, bc=None, schema=None, noindex=False, og_type="
 <a class="skip" href="#contenu">Aller au contenu</a>
 """ % dict(title=esc(full_title), desc=esc(desc), url=url, robots=robots, ogt=og_type, site=esc(CFG["SITE_NAME"]),
            site_url=CFG["SITE_URL"], css=asset("/assets/css/style.css"), ld="\n".join(ld(s) for s in schema))
+    if home:
+        head = head.replace('<meta charset="utf-8">\n', '<meta charset="utf-8">\n<meta name="google-site-verification" content="8Eum5sM8CKG_pU2vkQdgZWC1FIMhZrVIEEI3VE8otf8" />\n', 1)
     header = """<header class="hd">
 <div class="wrap hd-top">
 <a class="brand" href="/" aria-label="%(site)s — accueil">%(logo)s<span>%(site)s</span></a>
