@@ -1,7 +1,7 @@
 # GagnerPlus 2027 — guide de mise en ligne
 
 Site éditorial statique (HTML/CSS/JS, sans serveur ni compilation). Prêt pour GitHub + Cloudflare Pages.
-Aucun nom de domaine n'est réservé ni configuré. Les URL du sitemap/canonical utilisent une adresse **provisoire** (`https://gagnerplus-2027.pages.dev`) à remplacer (voir §7).
+Aucun nom de domaine n'est réservé ni configuré. Les URL du sitemap/canonical utilisent une adresse **provisoire** (`https://gagnerargent.pages.dev`) à remplacer (voir §7).
 
 ## 1. Créer le dépôt GitHub
 Sur github.com : **New repository** → nom au choix (ex. `gagnerplus`) → *Private* ou *Public* → créer sans README.
